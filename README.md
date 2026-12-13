@@ -12,7 +12,7 @@ Security Monitor is a custom Odoo addon that connects selected security events t
 
 **Public portfolio:** this repository contains the project overview, interface screenshots and a sample report. Application source code and private OI addons are not distributed here. All case data shown is synthetic.
 
-![Security dashboard showing recent alerts, severity, workflow status and event activity](assets/screenshots/dashboard.jpg)
+![Security dashboard showing recent alerts, severity, workflow status and event activity](assets/screenshots/dashboard.png)
 
 **Explore:** [Guided walkthrough](docs/walkthrough.md) · [Project case study](docs/project-overview.md) · [Workflow and roles](docs/workflow-and-roles.md) · [Verification and scope](docs/verification-and-scope.md) · [Sample PDF report](assets/reports/sample-incident-report.pdf)
 
@@ -62,8 +62,8 @@ An alert describes the triggering activity and links its supporting events to th
 
 <table>
   <tr>
-    <td width="50%"><a href="assets/screenshots/alert-explanation.jpg"><img src="assets/screenshots/alert-explanation.jpg" alt="Alert explanation with supporting export event"></a></td>
-    <td width="50%"><a href="assets/screenshots/automatic-routing.jpg"><img src="assets/screenshots/automatic-routing.jpg" alt="Automatically routed incident in Review with team lead and members"></a></td>
+    <td width="50%"><a href="assets/screenshots/alert-explanation.png"><img src="assets/screenshots/alert-explanation.png" alt="Alert explanation with supporting export event"></a></td>
+    <td width="50%"><a href="assets/screenshots/automatic-routing.png"><img src="assets/screenshots/automatic-routing.png" alt="Automatically routed incident in Review with team lead and members"></a></td>
   </tr>
 </table>
 
@@ -71,7 +71,7 @@ An alert describes the triggering activity and links its supporting events to th
 
 Rules combine the event type, relevant threshold or schedule, severity and responsible team. Out-of-hours detection uses the Working Hours assigned to the linked employee profile.
 
-![Three active detection rules with their responsible teams and severities](assets/screenshots/detection-rules.jpg)
+![Three active detection rules with their responsible teams and severities](assets/screenshots/detection-rules.png)
 
 ### Share an investigation outcome
 

@@ -6,7 +6,7 @@ This is a screenshot-based demo of the working application. The screens were cap
 
 The dashboard shows activity in the selected period, the latest alerts and the currently open incident workload. Severity appears Critical first; incident status follows the workflow order. The period selector offers This Week, This Month and Custom.
 
-![Dashboard with current workload and recent alerts](../assets/screenshots/dashboard.jpg)
+![Dashboard with current workload and recent alerts](../assets/screenshots/dashboard.png)
 
 The current-workload totals cover open incidents across all dates. Period-based activity totals answer a different question: what was recorded during the selected range.
 
@@ -14,7 +14,7 @@ The current-workload totals cover open incidents across all dates. Period-based 
 
 In this synthetic example, a successful CSV export contains 15,000 source records and exceeds a configured limit of 10,000. The alert states the reason and provides the supporting event, detection rule and incident links.
 
-![Alert showing an export-limit explanation and the supporting event](../assets/screenshots/alert-explanation.jpg)
+![Alert showing an export-limit explanation and the supporting event](../assets/screenshots/alert-explanation.png)
 
 This alert demonstrates detection and investigation routing. It does not mean the export was blocked or that the activity was necessarily malicious. It is a historical sample from a separate rule; the active rules shown below are the current configuration.
 
@@ -22,7 +22,7 @@ This alert demonstrates detection and investigation routing. It does not mean th
 
 The linked automatic incident is already in Review. Its responsible team, lead and members are visible, along with the original detection rule and a readable initial description.
 
-![Automatic incident in Review assigned to the Cyber Security Team](../assets/screenshots/automatic-routing.jpg)
+![Automatic incident in Review assigned to the Cyber Security Team](../assets/screenshots/automatic-routing.png)
 
 The lead reviews the case and assigns eligible investigators. Investigation and quality assurance then follow the responsibility rules in [Workflow and roles](workflow-and-roles.md).
 
@@ -30,7 +30,7 @@ The lead reviews the case and assigns eligible investigators. Investigation and 
 
 The three active rules shown here cover large contact exports, repeated failed logins and out-of-hours data exports. Each includes a responsible team and severity. The threshold column is relevant to count-based rules; out-of-hours rules use the linked employee's Working Hours instead.
 
-![Detection rules with severity, responsible team and thresholds](../assets/screenshots/detection-rules.jpg)
+![Detection rules with severity, responsible team and thresholds](../assets/screenshots/detection-rules.png)
 
 Only the security manager maintains rules. Cybersecurity users can inspect them without receiving rule-editing permission.
 
@@ -38,7 +38,7 @@ Only the security manager maintains rules. Cybersecurity users can inspect them 
 
 Team configuration identifies the lead for each service area. An incident also shows the selected team's members so the requester can understand who may handle it.
 
-![Incident teams and their leads](../assets/screenshots/incident-teams.jpg)
+![Incident teams and their leads](../assets/screenshots/incident-teams.png)
 
 ## 6. Read the investigation outcome
 
