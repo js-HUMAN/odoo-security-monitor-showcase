@@ -1,0 +1,21 @@
+# This repository contains presentation materials only.
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.conf
+*.ini
+*.log
+*.sql
+*.dump
+*.backup
+*.mmdb
+odoo/
+enterprise/
+addons/
+custom-addon/
+oi_*/
+.venv/
+node_modules/
