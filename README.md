@@ -38,18 +38,16 @@ This project brings those steps into Odoo, alongside the users, teams and employ
 
 ## How a case moves forward
 
+Employee reports start in New. Detection alerts create automatic cases directly in Review for the responsible team's lead.
+
 ```mermaid
 flowchart LR
-    A[Employee report] --> B[New]
-    B --> C[Review]
-    D[Security events] --> E[Detection rule]
-    E --> F[Alert and automatic incident]
-    F --> C
-    C --> G[Investigate]
-    G --> H[Quality Assurance]
-    H --> I[Closed]
-    H -->|Further work required| G
-    C -->|Rejected with a reason| J[Rejected]
+    New --> Review
+    Review --> Investigate
+    Investigate --> QA[Quality Assurance]
+    QA --> Closed
+    QA -->|Return| Investigate
+    Review -->|Reject| Rejected
 ```
 
 The team lead reviews the case and selects investigators from the responsible team, including the lead when appropriate. Investigators submit a written report. Manual cases return to the requester for quality assurance; automatic cases use the configured team-lead review path, with an independent manager fallback when the lead investigated the case.
